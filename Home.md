@@ -49,3 +49,12 @@ flowchart LR
 | `P3` | `Ideas` | `Resolve estimates` · `Org pages` · `Domain renewal` · `Profile cache` · `Code Quality off` | Backlog ideas |
 | `P1` | `Done` | [`#303`](https://github.com/Colorado-Startups/space-peak/pull/303), [`#302`](https://github.com/Colorado-Startups/space-peak/pull/302), [`#301`](https://github.com/Colorado-Startups/space-peak/pull/301), [`#299`](https://github.com/Colorado-Startups/space-peak/issues/299) | Live `spacepeak.co` launch + `<= 8` road sync + Null DKIM + `sync-cs-data.yml` |
 | Board | Live | [`Project #11`](https://github.com/orgs/Colorado-Startups/projects/11) | Complete prioritized backlog (`61` items) |
+
+## 🤝 Attribution & Region Games Sync
+
+> Built jointly by Colorado Startups and Colorado Compute.
+
+| Metric | State | Tracker |
+| --- | --- | --- |
+| Region Games Hub | `Space Peak` ranked live #1 to #6 on `coloradostartups.org` (`website#234`, `ce462ef`) | [`Project #11`](https://github.com/orgs/Colorado-Startups/projects/11) |
+| Co-Brand & Site | `spacepeak.co` synchronized with `/regions/space-peak/` | [Issues](https://github.com/Colorado-Startups/space-peak/issues) |
