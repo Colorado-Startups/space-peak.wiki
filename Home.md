@@ -1,27 +1,28 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.2/dist/crests/space-peak-512.png" alt="Space Peak crest: a griffin" width="96">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/space-peak-512.png" alt="Space Peak crest: a griffin" width="96">
 
 # Space Peak Wiki
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  DATA["data/ and 02_substance/<br/>claims register"] --> ASTRO["Astro 7 static build<br/>+ Worker /mcp"]
+  DATA["data/ and 02_substance/<br/>claims register"] --> ASTRO["Astro 7 static site<br/>+ Worker /mcp"]
   CS["coloradostartups.org<br/>daily sync-cs-data issue check"] -.-> DATA
-  ASTRO --> WB["Cloudflare Workers Builds"]
-  WB --> SP["spacepeak.co"]
+  ASTRO --> WB["Cloudflare Workers Builds<br/>(main deploy live)"]
+  WB --> SP["spacepeak.co<br/>HTTP/2 200"]
   SP --> NET["#2 of 6 Colorado Startups Places"]
 ```
 
 [![Space Peak map](https://coloradostartups.org/maps/space-peak.svg)](https://coloradostartups.org/regions/space-peak/)
 
-## 📊 KPIs & Rank (`#2 of 6`)
+## 📊 KPIs & Live Rank (`#2 of 6`)
 
 | Metric | Value | Source |
 |---|---|---|
-| Live Domain | [`https://spacepeak.co`](https://spacepeak.co) (live HTTP 200) | Cloudflare Worker |
-| Place Loop Cities | Colorado Springs, Fountain (`89 sq mi`, `0.94x` SV) | `website/data/geo` |
-| Brand Towns | Colorado Springs, Manitou Springs | Brand `v5.0.0-rc.2` |
-| Baseline 4-Way Tally | `7` Startups · `2` Investors · `5` Events · `36` Resources (`50` total) | `coloradostartups.org` |
-| MCP Endpoint | `https://spacepeak.co/mcp` (Stateless Streamable HTTP) | `site/worker/mcp.ts` |
+| Live Domain | [`https://spacepeak.co`](https://spacepeak.co) (`HTTP/2 200`, `0` `noindex`) | Cloudflare Worker |
+| Footprint & Loop | `89 sq mi` (`0.94x` SV, `22.7 mi` span, `5` roads: `I-25 · Interquest Pkwy · Powers Blvd · Mesa Ridge Pkwy · US-85`) | `website#224` / `space-peak#303` |
+| Loop Cities | Colorado Springs, Fountain (`Brand` towns: Colorado Springs, Manitou Springs) | `data/cs-regions.json` |
+| 4-Way Tally | `7` Startups · `2` Investors · `11` Events · `36` Resources (`56` score) | Live `cs-regions.json` |
+| MCP & Discovery | [`spacepeak.co/mcp`](https://spacepeak.co/mcp) (11 tools), `api-catalog`, `server-card.json`, `ai-catalog.json`, `llms.txt` | `site/worker/mcp.ts` |
 
 ## 🧭 Architecture & Anchors
 
@@ -31,21 +32,20 @@ flowchart LR
 | Build & Worker | Astro 7 static site + `site/worker/mcp.ts` (`run_worker_first: ["/mcp"]`) |
 | Upstream Sync | `.github/workflows/sync-cs-data.yml` (daily read-only check -> deduplicated issue) |
 
-## 🔒 DNS and Security Posture
+## 🔒 DNS & Security Posture
 
 | Control | State |
 |---|---|
-| Redirect and edge | `www` 308, RUM off per `#294` |
-| DNSSEC | `active` |
-| Null DKIM | `*._domainkey` live via `#299` |
-| Registrar | `email_verified: true` |
+| Redirect and edge | `$0` Free Cloudflare zone, `www` 308 -> apex, RUM off per `#294` |
+| DNSSEC | `active` (`DS 2371 13 2` verified on `1.1.1.1`) |
+| Mail & Registrar | Null MX `0 .`, SPF `-all`, strict DMARC, Null DKIM `*._domainkey` live (`#299`), `email_verified: true` |
 
-## 🎯 Issues & Project Board (`#11`)
+## 🎯 Project Board (`#11`)
 
-| Priority | Item | State |
-|---|---|---|
-| `In Progress` | `#300` | Wave 4A: Brand `v5.0.0-rc.2` tokens + `space_peak_map.py` commit + `#N of 6` badge + 3 `.well-known` files |
-| `In Progress` | `#298` | Sync retired region CSS tokens to Brand `v5.0.0-rc.2` |
-| `Done` | `#301` | W3-B: `sync-cs-data.yml` issue-handoff workflow |
-| `Done` | `#299` | Null DKIM `*._domainkey` live |
-| Board | [`Project #11`](https://github.com/orgs/Colorado-Startups/projects/11) | Complete history & backlog |
+| Priority | Status | Item | Scope |
+|---|---|---|---|
+| `P1` | `Next` | `Brand v5 final pin` | Final `Brand v5.0.0` release pin + cross-section painting hold |
+| `P2` | `Ideas` | `One-core Quality build` · `Admin readings age` | Infrastructure & telemetry hygiene |
+| `P3` | `Ideas` | `Resolve estimates` · `Org pages` · `Domain renewal` · `Profile cache` · `Code Quality off` | Backlog ideas |
+| `P1` | `Done` | [`#303`](https://github.com/Colorado-Startups/space-peak/pull/303), [`#302`](https://github.com/Colorado-Startups/space-peak/pull/302), [`#301`](https://github.com/Colorado-Startups/space-peak/pull/301), [`#299`](https://github.com/Colorado-Startups/space-peak/issues/299) | Live `spacepeak.co` launch + `<= 8` road sync + Null DKIM + `sync-cs-data.yml` |
+| Board | Live | [`Project #11`](https://github.com/orgs/Colorado-Startups/projects/11) | Complete prioritized backlog (`60` items) |
