@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/space-peak-512.png" alt="Space Peak crest: a griffin" width="96">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0/dist/crests/space-peak-512.png" alt="Space Peak crest: a griffin" width="96">
 
 # Space Peak Wiki
 
@@ -48,4 +48,4 @@ flowchart LR
 | `P2` | `Ideas` | `One-core Quality build` · `Admin readings age` | Infrastructure & telemetry hygiene |
 | `P3` | `Ideas` | `Resolve estimates` · `Org pages` · `Domain renewal` · `Profile cache` · `Code Quality off` | Backlog ideas |
 | `P1` | `Done` | [`#303`](https://github.com/Colorado-Startups/space-peak/pull/303), [`#302`](https://github.com/Colorado-Startups/space-peak/pull/302), [`#301`](https://github.com/Colorado-Startups/space-peak/pull/301), [`#299`](https://github.com/Colorado-Startups/space-peak/issues/299) | Live `spacepeak.co` launch + `<= 8` road sync + Null DKIM + `sync-cs-data.yml` |
-| Board | Live | [`Project #11`](https://github.com/orgs/Colorado-Startups/projects/11) | Complete prioritized backlog (`60` items) |
+| Board | Live | [`Project #11`](https://github.com/orgs/Colorado-Startups/projects/11) | Complete prioritized backlog (`61` items) |
