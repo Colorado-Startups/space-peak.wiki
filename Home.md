@@ -9,19 +9,19 @@ flowchart LR
   CS["coloradostartups.org<br/>daily sync-cs-data check"] -.-> DATA
   ASTRO --> WB["Cloudflare Workers Builds<br/>main deploy live"]
   WB --> SP["spacepeak.co<br/>HTTP/2 200 · 0 noindex"]
-  SP --> NET["#2 of 6 Colorado Startups Places"]
+  SP --> NET["#3 of 6 Colorado Startups Places"]
 ```
 
 [![Map of the Space Peak region loop](https://coloradostartups.org/maps/space-peak.svg)](https://coloradostartups.org/regions/space-peak/)
 
-## 📊 KPIs & Live Rank (`#2 of 6`, `2026-12-11`)
+## 📊 KPIs & Live Rank (`#3 of 6`, `2026-12-14`)
 
 | Metric | Value | Source |
 | --- | --- | --- |
 | Live Domain | [`https://spacepeak.co`](https://spacepeak.co) (`HTTP/2 200`, `0` `noindex`) | Cloudflare Worker |
 | Footprint & Loop | `93 sq mi` (`0.98x` SV, `22.7 mi` span, `5` roads: `I-25 · Northgate Blvd · CO-83 · CO-21 · CO-16`) | [`website#259`](https://github.com/Colorado-Startups/website/pull/259) / [`#307`](https://github.com/Colorado-Startups/space-peak/pull/307) |
 | Corner Cities & Orgs | `Colorado Springs`, `Fountain` · `30` verified orgs (`15` inside loop incl. Kratos, `15` nearby) | `data/cs-regions.json` & `data/orgs/` |
-| 4-Way Tally | `7` Startups · `2` Investors · `9` Events · `36` Resources (`54` score, `#2 of 6`) | Live `data/cs-regions.json` |
+| 4-Way Tally (`2026-12-14`) | `7` Startups · `2` Investors · `13` Events · `36` Resources (`58` score, `#3 of 6`) · `1` Sponsor · `3` Mentors | Live [`cs-regions.json`](https://coloradostartups.org/data/cs-regions.json) via shared `region/` |
 | Brand & MCP | Brand `v5.0.0-rc.3` (next: `v5.4.0`), [`spacepeak.co/mcp`](https://spacepeak.co/mcp) (`11` tools), `api-catalog`, `server-card.json`, `ai-catalog.json`, `llms.txt` | `brand.lock.json` & `site/worker/mcp.ts` |
 | Sibling Regions | Photon Mountain (`92 sq mi`), Fusion Canyon (`98`), Aero Plateau (`96`), Therma Mesa (`98`), Genome Basin (`76`) | [`coloradostartups.org/regions/`](https://coloradostartups.org/regions/) |
 
