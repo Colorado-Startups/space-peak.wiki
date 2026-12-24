@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0/dist/crests/space-peak-512.png" alt="Space Peak crest: a griffin" width="96">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/space-peak-512.png" alt="Space Peak crest: a griffin" width="96">
 
 # 🏔️ Space Peak Wiki
 
@@ -22,7 +22,7 @@ flowchart LR
 | Footprint & Loop | `93 sq mi` (`0.98x` SV, `22.7 mi` span, `5` roads: `I-25 · Northgate Blvd · CO-83 · CO-21 · CO-16`) | [`website#259`](https://github.com/Colorado-Startups/website/pull/259) / [`#307`](https://github.com/Colorado-Startups/space-peak/pull/307) |
 | Corner Cities & Orgs | `Colorado Springs`, `Fountain` · `30` verified orgs (`15` inside loop incl. Kratos, `15` nearby) | `data/cs-regions.json` & `data/orgs/` |
 | 4-Way Tally (`2026-12-14`) | `7` Startups · `2` Investors · `13` Events · `36` Resources (`58` score, `#3 of 6`) · `1` Sponsor · `3` Mentors | Live [`cs-regions.json`](https://coloradostartups.org/data/cs-regions.json) via shared `region/` |
-| Brand & MCP | Brand `v5.0.0-rc.3` (next: `v5.4.0`), [`spacepeak.co/mcp`](https://spacepeak.co/mcp) (`11` tools), `api-catalog`, `server-card.json`, `ai-catalog.json`, `llms.txt` | `brand.lock.json` & `site/worker/mcp.ts` |
+| Brand & MCP | Brand `v5.10.0` (Decision 147 Hero Agents, `01_doctrine/tokens.css` synced), [`spacepeak.co/mcp`](https://spacepeak.co/mcp) (`11` tools), `api-catalog`, `server-card.json`, `ai-catalog.json`, `llms.txt` | `Colorado-Startups/brand@v5.10.0` & `website@94fa1658` |
 | Sibling Regions | Photon Mountain (`92 sq mi`), Fusion Canyon (`98`), Aero Plateau (`96`), Therma Mesa (`98`), Genome Basin (`76`) | [`coloradostartups.org/regions/`](https://coloradostartups.org/regions/) |
 
 ## 🧭 Work Routing
@@ -59,6 +59,7 @@ flowchart LR
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
+| Hero Agents Rename & `brand@v5.10.0` | [`PR #319`](https://github.com/Colorado-Startups/space-peak/pull/319) (`97de8ce`, Board `#11` `Done`) | Synced `01_doctrine/tokens.css` and `README.md` crest to `v5.10.0` (Decision 147); redeployed `spacepeak` Worker from `website@94fa1658` (`2026-12-24`) |
 | Board Card SVGs & Sibling Links | [`PR #309`](https://github.com/Colorado-Startups/space-peak/pull/309) (`1017847`, closes `#308`) | Updated `docs/cards/cards.json` SVGs and trimmed `README.md` to `469` words with Wiki + `5` siblings |
 | Smooth Space Peak Loop (`93 sq mi`) | [`PR #307`](https://github.com/Colorado-Startups/space-peak/pull/307) (`66ec98e`, closes `#306`) | Pinned [`website#259`](https://github.com/Colorado-Startups/website/pull/259) (`a5dfeb7`), rebuilt GeoJSON, moved Kratos to `area: loop`, synced `cs-regions.json` |
 | Brand `v5.0.0-rc.3` & 11-Tool `/mcp` | [`PR #302`](https://github.com/Colorado-Startups/space-peak/pull/302) (closes `#298`, `#300`) | Live `cs-regions` KPI strip, 7-app `/ai/`, 11-tool `/mcp`, six-region tokens |
